@@ -128,12 +128,6 @@ export const evidence = [
     src: "/assets/evidence/xjtlu-surf-award.jpg",
     alt: "XJTLU SURF school winner certificate",
   },
-  {
-    title: "TOEFL / MyBest",
-    detail: "English proficiency evidence for international technical communication.",
-    src: "/assets/evidence/toefl-score.jpg",
-    alt: "TOEFL MyBest score evidence",
-  },
 ];
 
 export const surfScreens = [
